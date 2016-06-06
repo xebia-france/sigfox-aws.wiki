@@ -4,5 +4,5 @@
 
 1. Go to mockbin.org and create a new bin
 2. Go to your Sigfox backend and paste your mockbin url
-![](http://pasteboard.co/1tYO2sc9.png)
+![](https://cdn.pbrd.co/images/1tYO2sc9.png)
 3. Test mockbin with your device
