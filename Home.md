@@ -13,3 +13,20 @@
 AWS or Bluemix (or Azure or Google if you are adventurous)
 
 ## AWS
+
+## IBM Bluemix
+1. Create a new service "[IoT Platform](https://console.eu-gb.bluemix.net/catalog/services/internet-of-things-platform/)"
+![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/01/service-name-and-create.png)
+![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/01/launch-dashboard1.png)
+2. Create a device
+![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/02/create-device-type.png)
+3. Fill the values with whatever you want (not a big deal here...)
+![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/01/add-device-type-4.png)
+4. Add your device
+![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/02/create-device.png)
+5. Use your Sigfox ID
+![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/01/add-device-type-6.png)
+6. Copy your credentials !
+![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/01/add-device-type-101.png)
+7. Your device is now handled by the service !
+![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/02/device.png)
