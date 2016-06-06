@@ -15,6 +15,7 @@ AWS or Bluemix (or Azure or Google if you are adventurous)
 ## AWS
 
 ## IBM Bluemix
+### Add your device in the IoT service
 1. Create a new service "[IoT Platform](https://console.eu-gb.bluemix.net/catalog/services/internet-of-things-platform/)"
 ![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/01/service-name-and-create.png)
 ![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/01/launch-dashboard1.png)
