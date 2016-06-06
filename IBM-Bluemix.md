@@ -17,7 +17,7 @@
 
 ### Link your Sigfox account with IoT Platform (OpenWhisk)
 1. [Install OpenWhisk CLI](https://new-console.ng.bluemix.net/openwhisk/cli) (must be logged into your Bluemix Account)
-2. Git clone the bridge source
+2. Git clone the bridge source and look into dockerSkeleton/DOCKERFILE && dockerSkeleton/buildAndPush.sh 
 3. Adapt it using your credentials
 ```
     vi src/service.js
@@ -35,6 +35,7 @@
 ```
 5. Build your container
 ```
+    cd dockerSkeleton
     ./buildAndPush.sh <docker hub login>/bluemix-sigfox-bridge
 ```
 6. Update or create your OpenWhisk Action
