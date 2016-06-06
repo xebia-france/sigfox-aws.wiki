@@ -40,7 +40,9 @@ AWS or Bluemix (or Azure or Google if you are adventurous)
 2. Git clone the bridge source
 3. Adapt it using your credentials
 4. Login to your dockerHub account
+
     docker login -u <docker hub login> -p <docker hub password>
+
 5. Build your container
     ./buildAndPush.sh <docker hub login>/bluemix-sigfox-bridge
 6. Update or create your OpenWhisk Action
