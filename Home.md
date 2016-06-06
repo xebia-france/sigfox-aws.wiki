@@ -58,7 +58,15 @@ AWS or Bluemix (or Azure or Google if you are adventurous)
 ```
     wsk action create <or update> --docker bluemixSigfoxBridge <docker hub login>/bluemix-sigfox-bridge
 ```
-7. Dry run your action
+7. Dry run your action with postman
+![](http://blog.xebia.fr/wp-content/uploads/2016/05/code-NodeJs-avec-Docker-1024x664.png)
+8. Debug using the activity ID received
+![](http://blog.xebia.fr/wp-content/uploads/2016/05/conteneur-callbacks-1024x582.png)
 ```
-    wsk action invoke --blocking --result bluemixSigfoxBridge
+wsk activation logs <activationID>
 ```
+9. Check if IoT received your input
+![](http://blog.xebia.fr/wp-content/uploads/2016/05/code-NodeJs-avec-Docker-1024x664.png)
+10. Add the callback in Sigfox backend
+TODO
+11. Try with the real device
