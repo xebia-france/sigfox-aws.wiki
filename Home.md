@@ -36,6 +36,16 @@ AWS or Bluemix (or Azure or Google if you are adventurous)
 1. [Install OpenWhisk CLI](https://new-console.ng.bluemix.net/openwhisk/cli) (must be logged into your Bluemix Account)
 2. Git clone the bridge source
 3. Adapt it using your credentials
+```
+    vi src/service.js
+    var config = {
+      "org" : "<org>",
+      "id" : "<device id>",
+      "type" : "<device type>",
+      "auth-method" : "token",
+      "auth-token" : "<device token>"
+    };
+```
 4. Login to your dockerHub account
 ```
     docker login -u <docker hub login> -p <docker hub password>
