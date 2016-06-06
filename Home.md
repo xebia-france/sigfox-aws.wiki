@@ -32,8 +32,7 @@ AWS or Bluemix (or Azure or Google if you are adventurous)
 7. Your device is now handled by the service !
 ![](https://developer.ibm.com/recipes/wp-content/uploads/sites/41/2016/02/device.png)
 
-### Link your Sigfox account with IoT Platform
-We'll use the OpenWhisk service.
+### Link your Sigfox account with IoT Platform (OpenWhisk)
 1. Install OpenWhisk CLI (must be logged into your Bluemix Account)
     https://new-console.ng.bluemix.net/openwhisk/cli
 2. Git clone the bridge source
