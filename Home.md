@@ -34,14 +34,15 @@ AWS or Bluemix (or Azure or Google if you are adventurous)
 
 ### Link your Sigfox account with IoT Platform
 We'll use the OpenWhisk service.
-0. Install OpenWhisk CLI (must be logged into your Bluemix Account)
+1. Install OpenWhisk CLI (must be logged into your Bluemix Account)
     https://new-console.ng.bluemix.net/openwhisk/cli
-1. Git clone the bridge source
-2. Adapt it using your credentials
-3. Login to your dockerHub account
+2. Git clone the bridge source
+3. Adapt it using your credentials
+4. Login to your dockerHub account
     docker login -u <docker hub login> -p <docker hub password>
-4. Build your container
+5. Build your container
     ./buildAndPush.sh <docker hub login>/bluemix-sigfox-bridge
-5. 
-wsk action create <or update> --docker bluemixSigfoxBridge <docker hub login>/bluemix-sigfox-bridge
-wsk action invoke --blocking --result bluemixSigfoxBridge
+6. Update or create your OpenWhisk Action
+    wsk action create <or update> --docker bluemixSigfoxBridge <docker hub login>/bluemix-sigfox-bridge
+7. Dry run your action
+    wsk action invoke --blocking --result bluemixSigfoxBridge
