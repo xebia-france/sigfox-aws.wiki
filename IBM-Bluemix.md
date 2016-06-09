@@ -60,6 +60,7 @@ TODO
 1. In IoT Foundation, add a new API key and keep it (menu "Access -> ApiKey -> Generate new Api Key")
 2. Create a new service "[IoT RealTime Insight](https://console.ng.bluemix.net/catalog/services/iot-real-time-insights/)"
 3. Add a dataSource with the previously generated ApiKey
+![](http://pasteboard.co/1ypDBjYu.png)
 ![](http://blog.xebia.fr/wp-content/uploads/2016/06/13.png)
 
 
