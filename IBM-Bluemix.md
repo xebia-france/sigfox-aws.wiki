@@ -58,9 +58,17 @@ TODO
 
 ### Dashboard your metrics
 1. In IoT Foundation, add a new API key and keep it (menu "Access -> ApiKey -> Generate new Api Key")
+![](https://cdn.pbrd.co/images/1ypF2Q1d.png)
 2. Create a new service "[IoT RealTime Insight](https://console.ng.bluemix.net/catalog/services/iot-real-time-insights/)"
 3. Add a dataSource with the previously generated ApiKey
-![](https://cdn.pbrd.co/images/1ypDBjYu.png)
 ![](http://blog.xebia.fr/wp-content/uploads/2016/06/13.png)
+![](https://cdn.pbrd.co/images/1ypDBjYu.png)
+4. Add a new message Schema, corresponding to the JSON you generate
+![](https://cdn.pbrd.co/images/1ypTBzIF.png)
+![](https://cdn.pbrd.co/images/1ypV8T1r.png)
+5. Go to Dashboards -> Browse Dashboards -> Add new dashboard
+6. Validate your new dashboard and edit it (using the gear wheel)
+7. Build your dashboard
+8. Test it with your device
 
 
