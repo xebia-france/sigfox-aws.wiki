@@ -71,4 +71,11 @@ TODO
 7. Build your dashboard
 8. Test it with your device
 
+### Create a business rule
+1. In IoT RealTime Insight, go to Analytics / Add new rule
+2. Define a new rule against your schema. For example, send a mail if temperature is over 23°C
+![](https://cdn.pbrd.co/images/1yqF60qO.png)
+3. Save your rule and activate it
+4. Test it with your device (blow on the temperature sensor if needed !)
+
 
