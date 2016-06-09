@@ -87,7 +87,7 @@ TODO
 5. Link your IoT Foundation service. Rebuild your app
 6. Go to your app url. You should see NodeRed starting page
 ![](https://cdn.pbrd.co/images/1ys3JjBl.png)
-7. Build your app and deploy
+7. Build your app (using cloudantDb node for example) and deploy
 ![](https://cdn.pbrd.co/images/1yscd8Og.png)
 8. Test it with your device
 
