@@ -78,4 +78,16 @@ TODO
 3. Save your rule and activate it
 4. Test it with your device (blow on the temperature sensor if needed !)
 
+### Persist data
+1. Go to Bluemix console
+2. Create a new IoT Nodejs Boiler plate, through Catalog
+![](https://cdn.pbrd.co/images/1yrFl17F.png)
+3. In the dashboard, go to your app
+4. Link an API or a service
+5. Link your IoT Foundation service. Rebuild your app
+6. Go to your app url. You should see NodeRed starting page
+![](https://cdn.pbrd.co/images/1ys3JjBl.png)
+7. Build your app and deploy
+![](https://cdn.pbrd.co/images/1yscd8Og.png)
+8. Test it with your device
 
