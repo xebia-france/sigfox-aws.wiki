@@ -8,22 +8,17 @@
 5. Your device is now handled by the service !
 
 ### Link your Sigfox account with AWS IoT (AWS Lambda)
-1. [Install OpenWhisk CLI](https://new-console.ng.bluemix.net/openwhisk/cli) (must be logged into your Bluemix Account)
-2. Git clone the bridge source and look into dockerSkeleton/DOCKERFILE && dockerSkeleton/buildAndPush.sh 
+1. Create a new Lambda with the following NodeJs source 
+````
+exports.sigfoxHandler = function(event, context) {
+ // Log message received from Sigfox
+ console.log("Start process : message received : " + JSON.stringify(event, void 0, 2));
+}
 ```
-    git clone https://github.com/xebia-france/sigfox-bluemix
-```
-3. Adapt it using your credentials
-```
-    vi src/service.js
-    var config = {
-      "org" : "<org>",
-      "id" : "<device id>",
-      "type" : "<device type>",
-      "auth-method" : "token",
-      "auth-token" : "<device token>"
-    };
-```
+2. In the Endpoint menu, expose a HTTP endpoint 
+![](http://blog.xebia.fr/wp-content/uploads/2016/04/Xebia-Atelier-plateforme-AWS-1.png)
+3. Test it with your object by fillin the callbak field in the Sigfox backend
+![](http://blog.xebia.fr/wp-content/uploads/2016/04/Xebia-Atelier-Plateforme-AWS-2.png)
 4. Login to your dockerHub account
 ```
     docker login -u <docker hub login> -p <docker hub password>
