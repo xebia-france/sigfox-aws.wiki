@@ -35,37 +35,11 @@ exports.sigfoxHandler = function(event, context) {
 8. Test with your object
 
 ### Dashboard your metrics
-1. In IoT Foundation, add a new API key and keep it (menu "Access -> ApiKey -> Generate new Api Key")
-![](https://cdn.pbrd.co/images/1ypF2Q1d.png)
-2. Create a new service "[IoT RealTime Insight](https://console.ng.bluemix.net/catalog/services/iot-real-time-insights/)"
-3. Add a dataSource with the previously generated ApiKey
-![](http://blog.xebia.fr/wp-content/uploads/2016/06/13.png)
-![](https://cdn.pbrd.co/images/1ypDBjYu.png)
-4. Add a new message Schema, corresponding to the JSON you generate
-![](https://cdn.pbrd.co/images/1ypTBzIF.png)
-![](https://cdn.pbrd.co/images/1ypV8T1r.png)
-5. Go to Dashboards -> Browse Dashboards -> Add new dashboard
-6. Validate your new dashboard and edit it (using the gear wheel)
-7. Build your dashboard
-8. Test it with your device
+1. AWS does not provide Dashboarding. YOu can choose your own, or use [Dashku](https://dashku.com/)
 
 ### Create a business rule
-1. In IoT RealTime Insight, go to Analytics / Add new rule
-2. Define a new rule against your schema. For example, send a mail if temperature is over 23°C
-![](https://cdn.pbrd.co/images/1yqF60qO.png)
-3. Save your rule and activate it
-4. Test it with your device (blow on the temperature sensor if needed !)
+
 
 ### Persist data
-1. Go to Bluemix console
-2. Create a new IoT Nodejs Boiler plate, through Catalog
-![](https://cdn.pbrd.co/images/1yrFl17F.png)
-3. In the dashboard, go to your app
-4. Link an API or a service
-5. Link your IoT Foundation service. Rebuild your app
-6. Go to your app url. You should see NodeRed starting page
-![](https://cdn.pbrd.co/images/1ys3JjBl.png)
-7. Build your app (using cloudantDb node for example) and deploy
-![](https://cdn.pbrd.co/images/1yscd8Og.png)
-8. Test it with your device
+
 
