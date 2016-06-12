@@ -19,29 +19,20 @@ exports.sigfoxHandler = function(event, context) {
 ![](http://blog.xebia.fr/wp-content/uploads/2016/04/Xebia-Atelier-plateforme-AWS-1.png)
 3. Test it with your object by fillin the callbak field in the Sigfox backend
 ![](http://blog.xebia.fr/wp-content/uploads/2016/04/Xebia-Atelier-Plateforme-AWS-2.png)
-4. Login to your dockerHub account
+4. Git clone https://github.com/xebia-france/sigfox-aws.git
+5. Edit simpleUplink.js to fill your object credentials
+6. Run simpleUplink.js using
 ```
-    docker login -u <docker hub login> -p <docker hub password>
+    npm install
+    node runLocal.js 
+    # runLocal.js needs to be edited
 ```
-5. Build your container
+7. Zip the whole directory and deploy and AWS Lambda
 ```
     cd dockerSkeleton
     ./buildAndPush.sh <docker hub login>/bluemix-sigfox-bridge
 ```
-6. Update or create your OpenWhisk Action
-```
-    wsk action create <or update> --docker bluemixSigfoxBridge <docker hub login>/bluemix-sigfox-bridge
-```
-7. Dry run your action with postman & debug using the activity ID received
-![](http://blog.xebia.fr/wp-content/uploads/2016/05/conteneur-callbacks-1024x582.png)
-```
-wsk activation logs <activationID>
-```
-8. Check if IoT received your input
-![](http://blog.xebia.fr/wp-content/uploads/2016/05/code-NodeJs-avec-Docker-1024x664.png)
-9. Add the callback in Sigfox backend
-TODO
-10. Try with the real device
+8. Test with your object
 
 ### Dashboard your metrics
 1. In IoT Foundation, add a new API key and keep it (menu "Access -> ApiKey -> Generate new Api Key")
