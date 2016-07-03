@@ -35,7 +35,7 @@ exports.sigfoxHandler = function(event, context) {
 8. Test with your object
 
 ### Dashboard your metrics
-1. AWS does not provide Dashboarding. YOu can choose your own, or use [Dashku](https://dashku.com/)
+1. AWS does not provide Dashboarding. You can choose your own, or use [Dashku](https://dashku.com/)
 
 ### Create a business rule
 
