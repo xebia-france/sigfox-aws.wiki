@@ -49,12 +49,14 @@ var data = {
 
 request.post({url: "https://dashku.com/api/transmission", body: data, json: true});
 ```
-3. With AWS IoT, you can setup a rule, which call a Lambda. Code a Lambda receiving the event from IoT, and push them to Dashku.
+3. With AWS IoT, you can setup a rule, which call a Lambda. Code a Lambda receiving the event from IoT, and push them to Dashku. Rules are coded using a SQL like syntax.
+
 ![](http://blog.xebia.fr/wp-content/uploads/2016/04/AWS-IoT.png)
 4. Test it with your device.
 
 ### Create a business rule
-
+1. In AWS IoT, create a new rule on your object
+2. Add a condition in your SQL-like condition
 
 ### Persist data
 
