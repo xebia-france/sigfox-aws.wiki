@@ -56,8 +56,17 @@ request.post({url: "https://dashku.com/api/transmission", body: data, json: true
 
 ### Create a business rule
 1. In AWS IoT, create a new rule on your object
-2. Add a condition in your SQL-like condition
+2. Add a condition in your SQL-like condition, based on temperature value.
+3. Use SNS to send an alert email.
+![](http://blog.xebia.fr/wp-content/uploads/2016/04/AWS-IoT-3.png)
+4. Test it with your device.
 
 ### Persist data
-
+1. Create a table in DynamoDB
+![](http://blog.xebia.fr/wp-content/uploads/2016/04/DynamoDB.png)
+2. Still in AWS IoT, create a new rule.
+3. Persist data into DynamoDb.
+![](http://blog.xebia.fr/wp-content/uploads/2016/04/AWS-IoT-2.png)
+4. Test it with your device.
+![](http://blog.xebia.fr/wp-content/uploads/2016/04/AWS-DynamoDB.png)
 
