@@ -36,6 +36,22 @@ exports.sigfoxHandler = function(event, context) {
 
 ### Dashboard your metrics
 1. AWS does not provide Dashboarding. You can choose your own, or use [Dashku](https://dashku.com/)
+![](http://blog.xebia.fr/wp-content/uploads/2016/04/IoT-sigfox.png)
+2. Using Dashku, you have to push your metrics through a REST call.
+```
+var request = require("request");
+
+var data = {
+  "bigNumber": 500,
+  "_id": "56f028b053146d7909011xxx",
+  "apiKey": "7c3585c7-3ac8-45fb-840a-3e33d7e6fxxx"
+};
+
+request.post({url: "https://dashku.com/api/transmission", body: data, json: true});
+```
+3. With AWS IoT, you can setup a rule, which call a Lambda. Code a Lambda receiving the event from IoT, and push them to Dashku.
+![](http://blog.xebia.fr/wp-content/uploads/2016/04/AWS-IoT.png)
+4. Test it with your device.
 
 ### Create a business rule
 
