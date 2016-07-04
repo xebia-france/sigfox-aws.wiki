@@ -8,7 +8,7 @@
 5. Your device is now handled by the service !
 
 ### Link your Sigfox account with AWS IoT (AWS Lambda)
-1. Create a new Lambda with the following NodeJs source 
+1. Create a new Lambda with the following NodeJs source. Don't forget to map your handler on AWS handler name.
 ````
 exports.sigfoxHandler = function(event, context) {
  // Log message received from Sigfox
