@@ -15,7 +15,7 @@ exports.sigfoxHandler = function(event, context) {
  console.log("Start process : message received : " + JSON.stringify(event, void 0, 2));
 }
 ```
-2. In the Endpoint menu, expose a HTTP endpoint 
+2. In the Endpoint menu, expose a HTTP endpoint WITHOUT AUTHENTICATION !
 ![](http://blog.xebia.fr/wp-content/uploads/2016/04/Xebia-Atelier-plateforme-AWS-1.png)
 3. Test it with your object by fillin the callbak field in the Sigfox backend
 ![](http://blog.xebia.fr/wp-content/uploads/2016/04/Xebia-Atelier-Plateforme-AWS-2.png)
