@@ -28,10 +28,6 @@ exports.sigfoxHandler = function(event, context) {
     # runLocal.js needs to be edited
 ```
 7. Zip the whole directory and deploy and AWS Lambda
-```
-    cd dockerSkeleton
-    ./buildAndPush.sh <docker hub login>/bluemix-sigfox-bridge
-```
 8. Test with your object
 
 ### Dashboard your metrics
